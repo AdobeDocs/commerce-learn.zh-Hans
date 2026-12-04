@@ -2,9 +2,9 @@
 user-guide-title: AI和Agentic Commerce视频和教程
 user-guide-description: 通过视频和教程了解Adobe Commerce中的AI和代理商务功能。
 breadcrumb-title: AI和代理Commerce
-source-git-commit: 1e3b88ec32913a3f7c47490b0140d86eb3be4f18
+source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
 workflow-type: tm+mt
-source-wordcount: '73'
+source-wordcount: '81'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 2%
 + [语义搜索](./semantic-search.md)
 + Commerce代理 {#agentic-commerce}
   + [产品发现](./commerce-ai-product-discovery.md)
+  + [适用于第三方商业平台的AI产品发现](./commerce-ai-product-discovery-third-party-platforms.md)
   + [代理创作](./agentic-authoring.md)
   + [基因开发](./agentic-development.md)
 

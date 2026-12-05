@@ -60,7 +60,7 @@ ht-degree: 0%
 
 观看系列以了解完整的演练，或重新访问流程特定部分的各个视频。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509000?captions=chi_hans&learn=on)
 
 ## 相关视频
 

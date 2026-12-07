@@ -43,4 +43,4 @@ ht-degree: 0%
 
 ## 其他资源
 
-若要了解有关购物者MCP服务器的详细信息，请参阅[购物者MCP服务器指南](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)。
+若要了解有关购物者MCP服务器的详细信息，请参阅[购物者MCP服务器指南](https://experienceleague.adobe.com/zh-hans/docs/commerce/shopper-mcp/overview)。

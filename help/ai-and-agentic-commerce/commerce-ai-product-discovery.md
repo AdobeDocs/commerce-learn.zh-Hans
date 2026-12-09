@@ -31,9 +31,9 @@ topic_v2:
 subfeature_v2:
   - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
     internal-label: Logs
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '274'
 ht-degree: 0%
 ---
 # Commerce AI产品发现
@@ -59,5 +59,8 @@ ht-degree: 0%
 * 目录扩充生成AI优化的产品名称和描述
 * 使用AI Content Visibility Checker验证改进
 
->[!VIDEO](https://video.tv.adobe.com/v/3492331?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
 
+## 其他资源
+
+要了解有关如何改进AI代理如何访问、理解产品以及将产品与购物者意图匹配的更多信息，请参阅[AI产品发现指南](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)。

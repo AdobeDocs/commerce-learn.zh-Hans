@@ -4,9 +4,9 @@ user-guide-description: 通过视频和教程了解 Adobe Commerce 和 Magento O
 breadcrumb-title: 视频和教程
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 3761e4759c611b08e7b6077cd767f667fddbb67b
+source-git-commit: c60c6c9fe2a435be26007e4903ee1d400c20ed0b
 workflow-type: tm+mt
-source-wordcount: '1153'
+source-wordcount: '1160'
 ht-degree: 2%
 ---
 
@@ -47,6 +47,7 @@ ht-degree: 2%
   + [创建您的第一个Adobe Commerce Optimizer实例](../adobe-commerce-optimizer/create-first-instance.md)
   + [带Commerce PaaS后端的Commerce Optimizer：概述](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [具有PaaS的Commerce Optimizer站点的先决条件](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
+  + [Commerce Optimizer与PaaS的连接详细信息](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
   + [管理Adobe Commerce Optimizer实例](../adobe-commerce-optimizer/managing-instances.md)
   + [摄取示例数据](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [使用GraphQL的首次查询](../adobe-commerce-optimizer/first-query.md)

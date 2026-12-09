@@ -56,7 +56,7 @@ Adobe Brand Visibility和Adobe Commerce Optimizer之间的集成为跨第三方�
 * 通过扩充目录生成以购物者为中心的产品名称和描述
 * 将扩充的产品内容同步回Salesforce Commerce Cloud并查看更新的店面体验
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509191?captions=chi_hans)
 
 ## 其他资源
 

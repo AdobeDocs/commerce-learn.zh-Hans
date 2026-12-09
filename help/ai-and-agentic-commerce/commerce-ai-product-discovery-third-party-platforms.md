@@ -16,9 +16,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: bd84d6fbf7f409e9e02b6e3a343d9fd7d7b7d101
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '419'
 ht-degree: 0%
 ---
 
@@ -56,4 +56,8 @@ Adobe Brand Visibility和Adobe Commerce Optimizer之间的集成为跨第三方�
 * 通过扩充目录生成以购物者为中心的产品名称和描述
 * 将扩充的产品内容同步回Salesforce Commerce Cloud并查看更新的店面体验
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509191?captions=chi_hans)
+
+## 其他资源
+
+要了解有关如何将商务目录连接到Adobe Brand Visibility的更多信息，请参阅[将商务目录与Adobe Brand Visibility集成](https://experienceleague.adobe.com/zh-hans/docs/commerce/abv-integration/overview)。

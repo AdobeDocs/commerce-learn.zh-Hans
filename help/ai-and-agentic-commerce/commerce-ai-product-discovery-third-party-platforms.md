@@ -60,4 +60,4 @@ Adobe Brand Visibility和Adobe Commerce Optimizer之间的集成为跨第三方�
 
 ## 其他资源
 
-要了解有关如何将商务目录连接到Adobe Brand Visibility的更多信息，请参阅[将商务目录与Adobe Brand Visibility集成](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)。
+要了解有关如何将商务目录连接到Adobe Brand Visibility的更多信息，请参阅[将商务目录与Adobe Brand Visibility集成](https://experienceleague.adobe.com/zh-hans/docs/commerce/abv-integration/overview)。

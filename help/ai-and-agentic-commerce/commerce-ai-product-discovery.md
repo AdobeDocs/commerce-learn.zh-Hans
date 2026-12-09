@@ -63,4 +63,4 @@ ht-degree: 0%
 
 ## 其他资源
 
-要了解有关如何改进AI代理如何访问、理解产品以及将产品与购物者意图匹配的更多信息，请参阅[AI产品发现指南](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)。
+要了解有关如何改进AI代理如何访问、理解产品以及将产品与购物者意图匹配的更多信息，请参阅[AI产品发现指南](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/ai-product-discovery/guide-overview)。

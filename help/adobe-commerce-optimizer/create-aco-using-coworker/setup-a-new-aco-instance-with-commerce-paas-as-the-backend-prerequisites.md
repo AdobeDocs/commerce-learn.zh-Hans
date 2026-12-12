@@ -36,7 +36,7 @@ ht-degree: 0%
 
 此会话仅检查先决条件。 下一节将介绍如何收集连接详细信息。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509231?captions=chi_hans)
 
 ## 相关视频
 

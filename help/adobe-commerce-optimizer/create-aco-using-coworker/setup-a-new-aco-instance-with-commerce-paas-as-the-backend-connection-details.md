@@ -61,7 +61,7 @@ ht-degree: 0%
 
 此会话仅收集连接详细信息。 在系列的后面部分，将这些值保留用于配置任务。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510344)
+>[!VIDEO](https://video.tv.adobe.com/v/3510352?captions=chi_hans)
 
 ## 相关视频
 

@@ -4,9 +4,9 @@ user-guide-description: 通过视频和教程了解 Adobe Commerce 和 Magento O
 breadcrumb-title: 视频和教程
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: c60c6c9fe2a435be26007e4903ee1d400c20ed0b
+source-git-commit: 784cb93358e13c078cb3b29ebcf723c2cc0e10d6
 workflow-type: tm+mt
-source-wordcount: '1160'
+source-wordcount: '1168'
 ht-degree: 2%
 ---
 
@@ -48,6 +48,7 @@ ht-degree: 2%
   + [带Commerce PaaS后端的Commerce Optimizer：概述](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [具有PaaS的Commerce Optimizer站点的先决条件](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
   + [Commerce Optimizer与PaaS的连接详细信息](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
+  + [安装Commerce Optimizer连接器并验证同步](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-commerce-connector-install-enable-integration-and-initial-sync-and-verify-the-sync.md)
   + [管理Adobe Commerce Optimizer实例](../adobe-commerce-optimizer/managing-instances.md)
   + [摄取示例数据](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [使用GraphQL的首次查询](../adobe-commerce-optimizer/first-query.md)
@@ -316,7 +317,7 @@ ht-degree: 2%
     + [PWA Docker开发](../pwa/pwa-docker-development.md)
     + [设置Venia以进行开发](../pwa/set-up-venia-for-dev.md)
 
-+ [AI和智能商务](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
++ [AI和智能商务](https://experienceleague.adobe.com/en/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
 
 + 监控、分析和支持 {#monitoring-analytics-support}
   + 可观测性 {#observability}

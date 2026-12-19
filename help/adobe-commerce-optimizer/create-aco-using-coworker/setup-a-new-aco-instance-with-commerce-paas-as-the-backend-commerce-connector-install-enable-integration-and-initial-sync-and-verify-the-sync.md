@@ -65,4 +65,4 @@ ht-degree: 0%
 
 安装连接器并验证目录同步后，请返回到Co-worker以执行实施的下一个步骤。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510547?captions=chi_hans&learn=on)
